@@ -1,0 +1,11 @@
+{
+  "rows_before": 560,
+  "rows_after": 501,
+  "columns": [
+    "order_id",
+    "order_date",
+    "customername",
+    "state",
+    "city"
+  ]
+}

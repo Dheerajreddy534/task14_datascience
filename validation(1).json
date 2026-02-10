@@ -1,0 +1,15 @@
+{
+  "rows_before": 1000,
+  "rows_after": 1000,
+  "columns": [
+    "transaction_id",
+    "date",
+    "customer_id",
+    "gender",
+    "age",
+    "product_category",
+    "quantity",
+    "price_per_unit",
+    "total_amount"
+  ]
+}

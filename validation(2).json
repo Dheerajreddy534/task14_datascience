@@ -1,0 +1,17 @@
+{
+  "rows_before": 3333,
+  "rows_after": 3333,
+  "columns": [
+    "churn",
+    "accountweeks",
+    "contractrenewal",
+    "dataplan",
+    "datausage",
+    "custservcalls",
+    "daymins",
+    "daycalls",
+    "monthlycharge",
+    "overagefee",
+    "roammins"
+  ]
+}
